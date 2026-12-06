@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (index < text.length) {
                 researcherElement.textContent += text.charAt(index);
                 index++;
-                setTimeout(typeEffect, 80); // Velocidad de escritura
+                setTimeout(typeEffect, 25); // Velocidad de escritura rápida
             }
         }
         typeEffect();

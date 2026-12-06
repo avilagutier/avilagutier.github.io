@@ -548,7 +548,7 @@ footer p {
   display: flex;
   justify-content: center;
   align-items: center;
-  margin-top: 1.75rem;
+  margin-top: 1.5rem;
   padding-top: 1.25rem;
   border-top: 1px solid rgba(21, 67, 96, 0.12);
 }
@@ -557,15 +557,64 @@ html.dark-theme .cover-brand-seal {
   border-top-color: rgba(241, 245, 249, 0.12);
 }
 
+.cv-seal-link {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: 12px;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.cv-seal-link:hover {
+  transform: translateY(-2px);
+  background-color: rgba(217, 119, 6, 0.06);
+}
+
 .brand-seal-img {
-  width: 140px;
+  width: 115px;
   height: auto;
   opacity: 0.95;
+  border-radius: 10px;
   transition: transform 0.3s ease, opacity 0.3s ease;
   filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.08));
 }
 
-.brand-seal-img:hover {
-  transform: scale(1.06);
+html.dark-theme .brand-seal-img {
+  background-color: #f8fafc;
+  padding: 6px;
+}
+
+.cv-seal-link:hover .brand-seal-img {
+  transform: scale(1.05);
   opacity: 1;
+}
+
+.cv-seal-badge {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #154360;
+  background-color: #f4f6fa;
+  border: 1.5px solid #D97706;
+  padding: 5px 14px;
+  border-radius: 20px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.cv-seal-link:hover .cv-seal-badge {
+  background-color: #D97706;
+  color: #ffffff;
+}
+
+html.dark-theme .cv-seal-badge {
+  color: #f1f5f9;
+  background-color: #0f172a;
+}
+
+html.dark-theme .cv-seal-link:hover .cv-seal-badge {
+  background-color: #D97706;
+  color: #ffffff;
 }
